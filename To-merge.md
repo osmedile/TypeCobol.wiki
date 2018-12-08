@@ -2,6 +2,10 @@
 * CEFixEquals
 * ToSort
 * OptimSymbolTable
+ - globally:
+   - incremental 20%
+   - full         1%
+
  - 20fc89c3] Limit search in SymbolTable to specified Scope
    - incremental 7%
    - full < 1%
