@@ -1,6 +1,6 @@
 fun main(){var s="0";var l=' ';readLine()?.forEach{it.toInt().toString(2).padStart(7,'0').forEach{d->if(l!=d)print(s+if(d=='1')" " else "0 ");print("0");s=" 0";l=d}}}
 
-
+fun main(){var s="0";var l=' ';readLine()?.onEach{it.toInt().toString(2).padStart(7,'0').onEach{d->if(l!=d)print(s+if(d=='1')" " else "0 ");print("0");s=" 0";l=d}}}
 
 
 fun main(){var s="0";var l=' ';readLine()?.forEach{it.toInt().toString(2).padStart(7,'0').forEach{
@@ -8,7 +8,8 @@ fun main(){var s="0";var l=' ';readLine()?.forEach{it.toInt().toString(2).padSta
 }}}
 
 
-fun main(){var C = "C".fold(' ',{
-    l: String,d->"fsdfsdf"})}
-    // d->if(l!=d)print(s+"0 "[d.]);print("0");s=" 0";l=d
-//})}
+fun main(){var s="0";"C".fold(' ', {
+    l,c->c.toInt().toString(2).padStart(7,'0').reduce({
+    _,d->if(l!=d)print(s+if(d=='1')" " else "0 ");print("0");s=" 0";d
+    //d->if(l!=d)print(s+if(d=='1')" " else "0 ");print("0");s=" 0";l=d
+})})}
