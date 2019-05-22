@@ -24,3 +24,10 @@ fun main(){var s="0";readLine()?.fold(' ',{
     t,c->c.toInt().toString(2).padStart(7,'0').fold(t,{
         e,d->print((if(e!=d)s+d+" 0" else "0").replace("1",""));s=" 0";d
     })})}
+
+
+    println("CC".fold("",{a,c->a+c.toInt().toString(2).padStart(7,'0')})
+            .replace(Regex("(^|[^0])0"), "$1 00 0")
+             .replace(Regex("(^|[^1])1"), "$1 0 0")
+             .replace("1","0").trim()
+           )
