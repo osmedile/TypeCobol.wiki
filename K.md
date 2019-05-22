@@ -17,3 +17,10 @@ fun main(){var l=' ';"CC".fold("0",{
     t,c->c.toInt().toString(2).padStart(7,'0').fold(t,{
     t,d->if(l!=d)print(t+if(d=='1')" " else "0 ");print("0");l=d;" 0"
 })})}
+
+
+163
+fun main(){var s="0";readLine()?.fold(' ',{
+    t,c->c.toInt().toString(2).padStart(7,'0').fold(t,{
+        e,d->print((if(e!=d)s+d+" 0" else "0").replace("1",""));s=" 0";d
+    })})}
