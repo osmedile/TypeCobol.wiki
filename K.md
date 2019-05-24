@@ -30,3 +30,16 @@ fun main(){var s="0";readLine()?.fold(' ',{
              .replace(Regex("(^|[^1])1"), "$1 0 0")
              .replace("1","0").trim()
            )
+
+
+function binstr(val : longint; cnt : byte) : shortstring;
+var
+  i : longint;
+begin
+  binstr[0] := char(cnt);
+  for i := cnt downto 1 do
+   begin
+     binstr[i] := char(48 + val and 1);
+     val := val shr 1;
+   end;
+end;     
