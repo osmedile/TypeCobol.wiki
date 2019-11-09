@@ -39,8 +39,9 @@
   * [[Pointer|Pointer]] 
 
 * [[Detailed Rules|DetailedRules]] 
-  * [[Code generation|TypeCobolCodegen]]
 
+
+**[[Code generation |TypeCobolCodegen]]**
 
 **[[Command Line Interface|Command-Line-Interface]]**
 
