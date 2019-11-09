@@ -5,11 +5,12 @@
 * [[FAQ]]
 * [[Limitations of our Cobol parser|Limitations]]
 
-**TypeCobol language**
-* In a nutshell
+**TypeCobol language in a nutshell**
   * [[Types|TypeCobolTypesNutshell]]
   * [[Type samples|TypesSample]]
   * [[Procedures & Functions|TypeCobolFunctionNutshell]]
+
+**TypeCobol language**
 
 * [[Types (typedef and type)|TypeCobolTypes]]
   * [[UNSAFE clause|TypeCobolUnsafe]]
