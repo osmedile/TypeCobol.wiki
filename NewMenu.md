@@ -83,3 +83,21 @@
 * [[Git branching model|BranchingModel]]
 * [[Commit guidelines|CommitRules]]
 * [[How to create a release|HowToRelease]]
+
+Domaine sémantique
+- Beaucoup de tests dupliqués du Checker. De plus la logique de créer les éléments dans les Builder et de les contrôler dans les Checker n'est plus respecter
+- Beaucoup de tests dupliqués
+
+CFG
+- Suppression dépendance cyclique entre le coeur du parseur et le CFG (ex: class ParagraphSymbol)
+- Suppression du code en double pour la résolution des paragraphes + correction d'un bug sur la résolution des paragraphes #1710, #351, #1737
+- Mécanique générique pour brancher le CFG/DFA et de futurs analyses sur le parseur. VS mécanique précédente où l'appelant devait mettre en place un Listener et gérer également le débranchement de ce Listener. On exposait la mécanique interne à l'appelant et nous empêchait toute évolution technique
+- Séparation du modèle objet produit par le CFG de la façon de le générer. Auparant on exposait le "CFGBuilder" à l'appelant et il fallait passer par ce builder pour naviguer dans le modèle (aller dans les pgms nested). Maintenant on n'expose plus que le modèle.
+- Ajout de tests divers ( performs qui sortent via un go to, ordre incorret dans un perform thru)
+- Découvertes de bugs
+- Ajout de generics, remplacement d'object par Node
+- use more explicit names for generic type arguments
+- use stricter visibility when possible to avoid unproper usages
+- découpage d'une grosse classe en plus petite parties
+- remise à niveau du CFG pour Cobol V6.2
+- suppression de code mort
