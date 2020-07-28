@@ -87,6 +87,11 @@
 Domaine sémantique
 - Beaucoup de tests dupliqués du Checker. De plus la logique de créer les éléments dans les Builder et de les contrôler dans les Checker n'est plus respecter
 - Beaucoup de tests dupliqués
+- Du code dupliqué pour la résolution des symboles
+- suppression du code mort et de code dupliqué divers
+- Création de tests pour les Symboles
+- Mise en avant de bugs/code jamais fait sur la résolution des Function
+- Corrections des locks
 
 CFG
 - Suppression dépendance cyclique entre le coeur du parseur et le CFG (ex: class ParagraphSymbol)
