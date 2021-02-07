@@ -1,4 +1,5 @@
 CrossChecker
+```C#
 public static void CheckParagraph(Paragraph paragraph)
         {
             var paragraphs = paragraph.SymbolTable.GetParagraphs(paragraph.Name);
@@ -18,11 +19,12 @@ public static void CheckParagraph(Paragraph paragraph)
 
             CheckIsNotEmpty("Paragraph", paragraph);
         }
-
+```
 
 
 
 SymbolTable
+```C#
         /// <summary>
         /// Get all paragraphs in the current scope.
         /// </summary>
@@ -34,3 +36,4 @@ SymbolTable
             }
             return null;
         }
+```
