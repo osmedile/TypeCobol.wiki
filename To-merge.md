@@ -1,3 +1,4 @@
+```
 using System;
 using JetBrains.Annotations;
 using TypeCobol.Compiler.Nodes;
@@ -301,3 +302,4 @@ namespace TypeCobol.Compiler.CodeElements
         STRONG = 2
     }
 }
+```
